@@ -1,0 +1,14 @@
+.DS_Store
+.env
+*.env
+__pycache__/
+.ipynb_checkpoints/
+all_tweets.csv
+*.zip
+*.tar.gz
+venv/
+.venv/
+env/
+dist/
+build/
+
